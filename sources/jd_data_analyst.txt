@@ -1,0 +1,3 @@
+JOB DESCRIPTION 1: Data Analyst
+Must-have: 3+ years of data analysis experience; SQL; Excel; Bachelor's degree.
+Nice-to-have: Python; Power BI; Tableau; Statistics; Stakeholder reporting.

@@ -1,0 +1,3 @@
+JOB DESCRIPTION 2: BI Developer
+Must-have: 2+ years of BI experience; SQL; Power BI.
+Nice-to-have: DAX; ETL; Azure; Python; Data modeling.
